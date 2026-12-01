@@ -1,0 +1,33 @@
+export default function Footer() {
+    return (
+        <div className='references-container'>
+            <h1 className='section-header'>References:</h1>
+            {/* <div class="csl-bib-body" style="line-height: 2; margin-left: 2em; text-indent:-2em;">
+                <div class="csl-entry"><i>Calendar Year 2026 Hospital Outpatient Prospective Payment System (OPPS) and Ambulatory Surgical Center Final Rule (CMS-1834-FC) | CMS</i>. (2026, November 4). <a href="https://www.cms.gov/newsroom/fact-sheets/calendar-year-2026-hospital-outpatient-prospective-payment-system-opps-ambulatory-surgical-center">https://www.cms.gov/newsroom/fact-sheets/calendar-year-2026-hospital-outpatient-prospective-payment-system-opps-ambulatory-surgical-center</a></div>
+                <span class="Z3988" title="url_ver=Z39.88-2004&amp;ctx_ver=Z39.88-2004&amp;rfr_id=info%3Asid%2Fzotero.org%3A2&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Adc&amp;rft.type=webpage&amp;rft.title=Calendar%20Year%202026%20Hospital%20Outpatient%20Prospective%20Payment%20System%20(OPPS)%20and%20Ambulatory%20Surgical%20Center%20Final%20Rule%20(CMS-1834-FC)%20%7C%20CMS&amp;rft.description=Calendar%20Year%202026%20Hospital%20Outpatient%20Prospective%20Payment%20System%20(OPPS)%20and%20Ambulatory%20Surgical%20Center%20Final%20Rule%20(CMS-1834-FC)&amp;rft.identifier=https%3A%2F%2Fwww.cms.gov%2Fnewsroom%2Ffact-sheets%2Fcalendar-year-2026-hospital-outpatient-prospective-payment-system-opps-ambulatory-surgical-center&amp;rft.date=2026-11-04&amp;rft.language=en"></span>
+                <div class="csl-entry"><i>Find Healthcare Providers: Compare Care Near You | Medicare</i>. (n.d.). Retrieved November 28, 2026, from <a href="https://www.medicare.gov/care-compare/details/hospital/100314/view-all">https://www.medicare.gov/care-compare/details/hospital/100314/view-all</a></div>
+                <span class="Z3988" title="url_ver=Z39.88-2004&amp;ctx_ver=Z39.88-2004&amp;rfr_id=info%3Asid%2Fzotero.org%3A2&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Adc&amp;rft.type=webpage&amp;rft.title=Find%20Healthcare%20Providers%3A%20Compare%20Care%20Near%20You%20%7C%20Medicare&amp;rft.identifier=https%3A%2F%2Fwww.medicare.gov%2Fcare-compare%2Fdetails%2Fhospital%2F100314%2Fview-all"></span>
+                <div class="csl-entry"><i>Hospital Compare Overall Ratings Resources</i>. (n.d.). Retrieved November 18, 2026, from <a href="https://qualitynet.cms.gov/inpatient/public-reporting/overall-ratings/resources">https://qualitynet.cms.gov/inpatient/public-reporting/overall-ratings/resources</a></div>
+                <span class="Z3988" title="url_ver=Z39.88-2004&amp;ctx_ver=Z39.88-2004&amp;rfr_id=info%3Asid%2Fzotero.org%3A2&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Adc&amp;rft.type=webpage&amp;rft.title=Hospital%20Compare%20Overall%20Ratings%20Resources&amp;rft.identifier=https%3A%2F%2Fqualitynet.cms.gov%2Finpatient%2Fpublic-reporting%2Foverall-ratings%2Fresources"></span>
+                <div class="csl-entry"><i>Hospital General Information | Provider Data Catalog</i>. (n.d.). Retrieved November 16, 2026, from <a href="https://data.cms.gov/provider-data/dataset/xubh-q36u#data-table">https://data.cms.gov/provider-data/dataset/xubh-q36u#data-table</a></div>
+                <span class="Z3988" title="url_ver=Z39.88-2004&amp;ctx_ver=Z39.88-2004&amp;rfr_id=info%3Asid%2Fzotero.org%3A2&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Adc&amp;rft.type=webpage&amp;rft.title=Hospital%20General%20Information%20%7C%20Provider%20Data%20Catalog&amp;rft.identifier=https%3A%2F%2Fdata.cms.gov%2Fprovider-data%2Fdataset%2Fxubh-q36u%23data-table"></span>
+                <div class="csl-entry"><i>Hospitals—Overall hospital quality star rating | Provider Data Catalog</i>. (n.d.). Retrieved November 16, 2026, from <a href="https://data.cms.gov/provider-data/topics/hospitals/overall-hospital-quality-star-rating/">https://data.cms.gov/provider-data/topics/hospitals/overall-hospital-quality-star-rating/</a></div>
+                <span class="Z3988" title="url_ver=Z39.88-2004&amp;ctx_ver=Z39.88-2004&amp;rfr_id=info%3Asid%2Fzotero.org%3A2&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Adc&amp;rft.type=webpage&amp;rft.title=Hospitals%20-%20Overall%20hospital%20quality%20star%20rating%20%7C%20Provider%20Data%20Catalog&amp;rft.identifier=https%3A%2F%2Fdata.cms.gov%2Fprovider-data%2Ftopics%2Fhospitals%2Foverall-hospital-quality-star-rating%2F"></span>
+                <div class="csl-entry"><i>Photo by Jay Brand on Pexels</i>. (n.d.). Pexels. Retrieved November 27, 2026, from <a href="https://www.pexels.com/photo/upmc-building-framed-by-lush-greenery-32982364/">https://www.pexels.com/photo/upmc-building-framed-by-lush-greenery-32982364/</a></div>
+                <span class="Z3988" title="url_ver=Z39.88-2004&amp;ctx_ver=Z39.88-2004&amp;rfr_id=info%3Asid%2Fzotero.org%3A2&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Adc&amp;rft.type=webpage&amp;rft.title=Photo%20by%20Jay%20Brand%20on%20Pexels&amp;rft.description=Download%20this%20photo%20by%20Jay%20Brand%20for%20free%20on%20Pexels&amp;rft.identifier=https%3A%2F%2Fwww.pexels.com%2Fphoto%2Fupmc-building-framed-by-lush-greenery-32982364%2F&amp;rft.language=en-US"></span>
+                <div class="csl-entry">What Are Healthcare Star Ratings? (n.d.). <i>PointClickCare</i>. Retrieved November 16, 2026, from <a href="https://pointclickcare.com/glossary/healthcare-star-ratings/">https://pointclickcare.com/glossary/healthcare-star-ratings/</a></div>
+                <span class="Z3988" title="url_ver=Z39.88-2004&amp;ctx_ver=Z39.88-2004&amp;rfr_id=info%3Asid%2Fzotero.org%3A2&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Adc&amp;rft.type=blogPost&amp;rft.title=What%20Are%20Healthcare%20Star%20Ratings%3F&amp;rft.description=Learn%20what%20Healthcare%20Star%20Ratings%20are%2C%20how%20they%E2%80%99re%20calculated%2C%20and%20how%20they%20help%20patients%20and%20providers%20measure%20care%20quality%20and%20performance.&amp;rft.identifier=https%3A%2F%2Fpointclickcare.com%2Fglossary%2Fhealthcare-star-ratings%2F&amp;rft.language=en-US"></span>
+            </div> */}
+
+            <div className='intro-transition'>
+                <p className='transition-text'>
+                    Contact me at epandya@andrew.cmu.edu for any follow up questions! 
+                </p>
+
+                <h2 className='section-question'>
+                    Thank you! 
+                </h2>
+            </div>
+        </div>
+    )
+}
