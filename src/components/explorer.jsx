@@ -1,22 +1,67 @@
+import { TableauViz } from '@tableau/embedding-api-react'
+
 export default function Explorer() {
     return (
         <div className='call-to-action-container'>
             <h1 className='section-header'>How can you make an informed decision?</h1>
-            <p className='content'>
-                <ol>
-                    <li>Look up hospitals in your insurance plan to ensure that you receive at least partially covered care.</li>
-                    <li>Select from the hospitals below to understand each part of the star rating.</li>
-                    <li>Prioritize the measure groups that you value the most before choosign where to receive care.</li>
-                </ol>
+             <p className='content'>
+                Choosing a hospital involves more than comparing 
+                star ratings. Consider these three steps when 
+                deciding where to receive care.
             </p>
 
-            <div className='intro-transition'>
+            <ol className='action-list'>
+                <li><strong>Check Your Coverage:</strong> Identify hospitals within your insurance network and confirm coverage for the services you need.</li>
+                <li><strong>Compare Hospitals:</strong> Explore the PA hospitals below to understand how their performance differs across the five quality measure groups.</li>
+                <li><strong>Prioritize Your Needs:</strong> Consider the quality measures that matter the most to you, alongside your personal healthcare needs and other factors.</li>
+            </ol>
+
+            <div className='explorer-graph'>
+
+                <h2 className='explorer-header'>
+                    Explore Pennsylvania's Hospitals
+                </h2>
+
+                <p className='content'>
+                    Select two hospitals using the dropdowns below to compare their quality profiles.
+                </p>
+
+                <TableauViz
+                    src="https://public.tableau.com/views/CompareHospitalQualityPerformance/Dashboard1"
+                    width="100%"
+                    height="650px"
+                    device="desktop"
+                    hideTabs
+                    toolbar="hidden"
+                    className='distribution-graph'
+                />
+
+                <p className='source-caption'>
+                    Source: {' '}
+                    <a
+                        href="https://data.cms.gov/provider-data/topics/hospitals"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        CMS Hospital Quality Data
+                    </a>
+                </p>
+
+                <p className='source-caption'>
+                    Scores represent average percentile-based performance on selected quality measures 
+                    relative to rated Pennsylvania acute-care hospitals. Higher scores indicate better 
+                    relative performance. The number of available measures may vary by hospital. These scores 
+                    are not official CMS measure group ratings.
+                </p>
+            </div>
+
+            <div className='intro-transition explorer-conclusion'>
                 <p className='transition-text'>
-                    The limitations of hospital quality ratings include missing information, reporting periods, and differences in patients' healthcare needs.
+                    A hospital's overall star rating is a useful starting point, not a complete picture of healthcare quality. 
                 </p>
 
                 <h2 className='section-question'>
-                    Pause: Do you understand the limitations of the hospital quality star ratings? 
+                    Choose care that matters to you!
                 </h2>
             </div>
         </div>
