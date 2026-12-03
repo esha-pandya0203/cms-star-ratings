@@ -26,15 +26,17 @@ export default function Explorer() {
                     Select two hospitals using the dropdowns below to compare their quality profiles.
                 </p>
 
-                <TableauViz
-                    src="https://public.tableau.com/views/CompareHospitalQualityPerformance/Dashboard1"
-                    width="100%"
-                    height="650px"
-                    device="desktop"
-                    hideTabs
-                    toolbar="hidden"
-                    className='distribution-graph'
-                />
+                <div className='explorer-dashboard'>
+                    <TableauViz
+                        src="https://public.tableau.com/shared/PWXHKCH7G"
+                        width="100%"
+                        height="900px"
+                        device="desktop"
+                        hideTabs
+                        toolbar="hidden"
+                        className='distribution-graph'
+                    />
+                </div>
 
                 <p className='source-caption'>
                     Source: {' '}
