@@ -5,14 +5,14 @@ export default function Comparison() {
         <div className='comparison-container'>
             <h1 className='section-header'>Two Hospitals with the Same rating: Are They Actually the Same?</h1>
             <p className='content'>
-                The overall star rating groups hospitals together thay may have different underlying factors. 
+                The overall star rating groups hospitals together that may have different underlying factors. 
                 Two hospitals can earn the same overall star rating while performing differently in 
                 individual areas of care. 
             </p>
 
             <p className='content'>
-                Imagine you live in Allegheny County and you want to ensure you receive the best care possible. 
-                Looking at the hospitals in your insurance network, you find two hospitals that both recieved a 
+                Imagine you live in Allegheny County, and you want to ensure you receive the best care possible. 
+                Looking at the hospitals in your insurance network, you find two hospitals that both received a 
                 4-star quality rating: Allegheny Valley Hospital and UPMC Presbyterian Shadyside. 
             </p>
 
@@ -44,7 +44,7 @@ export default function Comparison() {
             </div> 
 
             <p className='content'>
-                Each score in the graph compares a hospita's performance on selected quality measures with other related 
+                Each score in the graph compares a hospital's performance on selected quality measures with other related 
                 Pennsylvania hospitals. The higher the score, the better the hospital performance in that category. 
             </p>
 

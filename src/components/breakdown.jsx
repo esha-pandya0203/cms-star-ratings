@@ -278,7 +278,7 @@ export default function RatingBreakdown() {
 
             <p className='content'>
                 These percentages 
-                show how much each category controbutes to the standard overall 
+                show how much each category contributes to the standard overall 
                 quality score, not the percentage of patients experiencing 
                 an outcome. 
             </p>

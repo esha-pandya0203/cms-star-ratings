@@ -9,8 +9,8 @@ export default function Intro() {
                     <div className='intro-text'>
                         <p className='content'>
                             The Centers for Medicare & Medicaid Services (CMS), a U.S. government agency, 
-                            evaluates hospital quality and assigns elibile hospitals an overall rating 
-                            on a scale of 1 to 5 stars. More stars generally indicates better overall performance 
+                            evaluates hospital quality and assigns eligible hospitals an overall rating 
+                            on a scale of 1 to 5 stars. More stars generally indicate better overall performance 
                             on the quality measures used by CMS.  
                         </p>
                         <p className='content'>
