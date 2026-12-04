@@ -3,22 +3,19 @@ import { TableauViz } from '@tableau/embedding-api-react'
 export default function Safety() {
     return (
         <div className='safety-container'>
-            <h1 className='section-header'>High Rated Hospitals Don't Always Guarantee Safety</h1>
+            <h1 className='section-header'>Highly Rated Hospitals Don't Always Guarantee Safety</h1>
             <p className='content'>
-                CMS is placing an extra emphasis on the Safety of Care measure group 
-                when calculating overall hospital quality star ratings. 
-                In 2026, hospitals in the lowest performing 25 percent in this measure 
-                group can only earn a maximum of 4 out of 5 starts. Beginning in 2027, 
-                hospitals in the lowest quartile of the Safety of Care measure group 
-                will have its overall star rating reduced by 1 star for initial ratings 
-                of 2-5 stars.
+                Patient safety is an important part of hospital quality. However, strong 
+                performance in other areas can sometimes overshadow weaknesses in safety. 
+                To address this issue, CMS is placing an extra emphasis on patient safety 
+                when assigning overall hospital quality star ratings. 
             </p>
 
             <div className='safety-policy'>
                 <div className='policy-item'>
                     <h2 className='policy-year'>2026</h2>
                     <p className='content'>
-                        Hospitals in the lowest-performing quartile of the Safety of Care measure group 
+                        Hospitals in the bottom 25% for overall safety 
                         can receive a maximum of four stars. 
                     </p>
                 </div>
@@ -26,8 +23,8 @@ export default function Safety() {
                 <div className='policy-item'>
                     <h2 className='policy-year'>2027</h2>
                     <p className='content'>
-                        Hospitals in the lowest-performing quartile will have their overall rating 
-                        reduced by one star, with a minimum rating of one star (a hospital cannot 
+                        Hospitals in the bottom 25% for overall safety will lose 
+                        one star from their overall rating, with a minimum rating of one star (a hospital cannot 
                         be rated zero stars). 
                     </p>
                 </div>
@@ -68,6 +65,12 @@ export default function Safety() {
                         7 out of 72 hospitals
                     </p>
 
+                    <p className='content'>
+                        A national benchmark is a reference point used to evaluate hospital 
+                        performance. For example, hospitals may be compared with a national 
+                        reference level for certain healthcare-associated infections. 
+                    </p>
+
                 </div>
 
                 <div className='safety-graph'>
@@ -96,24 +99,10 @@ export default function Safety() {
             </div>
 
             <p className='content'>
-                In the visualization above, we can see that a high rating alone does not 
-                determine the safety of a hospital. 11.32% of hospitals with a 4-star 
-                rating have at least 1 safety measure scoring below the CMS benchmark, 
-                and 5.26% of 5 star rated hospitals do as well.
-            </p>
-
-            <h3>Revising UPMC Presbyterian Shadyside:</h3>
-
-            <p className='content'>
-                Despite receiving a 4 star overall rating, UPMC Presbyterian Shadyside 
-                reported at least one safety measure performing worse than the national 
-                benchmark. 
-            </p>
-
-            <p className='content'>
-                This does not necessarily mean that the hospital is unsafe, but 
-                it shows why you should take a closer look at the makeup of the rating 
-                instead of relying only on the overall score. 
+                Even among highly rated hospitals, some performed worse than the national benchmark 
+                on individual safety measures. This was observed among both four-star and five-star hospitals.
+                This does not mean that these hospitals are necessarily unsafe. Rather, it shows that a 
+                high overall rating can coexist with weaker performance in specific areas of patient safety. 
             </p>
 
             <div className='intro-transition'>
@@ -122,7 +111,7 @@ export default function Safety() {
                 </p>
 
                 <h2 className='section-question'>
-                    Pause: Do you understand the limitations of the hospital quality star ratings? 
+                    How can you use this information to make a more informed decision? 
                 </h2>
             </div>
         </div>

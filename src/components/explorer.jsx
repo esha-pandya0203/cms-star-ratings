@@ -12,9 +12,14 @@ export default function Explorer() {
 
             <ol className='action-list'>
                 <li><strong>Check Your Coverage:</strong> Identify hospitals within your insurance network and confirm coverage for the services you need.</li>
-                <li><strong>Compare Hospitals:</strong> Explore the PA hospitals below to understand how their performance differs across the five quality measure groups.</li>
+                <li><strong>Compare Hospitals:</strong> Explore the Pennsylvania hospitals below to understand how their performance differs across the five areas of healthcare quality.</li>
                 <li><strong>Prioritize Your Needs:</strong> Consider the quality measures that matter the most to you, alongside your personal healthcare needs and other factors.</li>
             </ol>
+
+            <p className='content'>
+                Select two hospitals using the dropdowns below to compare their performance across the five categories. 
+                You can also use the map to discover hospitals in your area. Click on a hospital and select which hospital profile you would like to update. 
+            </p>
 
             <div className='explorer-graph'>
 

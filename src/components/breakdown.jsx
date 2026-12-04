@@ -7,7 +7,7 @@ const measureGroups = [
         color: '#28547C',
         textColor: '#FFFFFF',
         description:
-            '"Mortality measures examine death rates in the 30 days following a hospitalization."',
+            'This category looks at how often patients die within 30 days of being admitted to a hospital for certain serious conditions or procedures, such as heart attacks or surgery.', 
         question:
             'How well does the hospital help patients survive serious health conditions?', 
         source: 'Medicare Care Compare',
@@ -20,7 +20,7 @@ const measureGroups = [
         color: '#D9B36C',
         textColor: '#222222',
         description:
-            'Patient Experience measure group is based on results from the HCAHPS Survey, a national, standardized public survey of patient\'s perspectives of hospital care.', 
+            'This category uses a national survey to understand patients\' experiences during their hospital stay (including communication, cleanliness, and overall experience).', 
         question:
             'How do patients experience the care they receive?', 
         source: 'Medicare Care Compare',
@@ -33,7 +33,7 @@ const measureGroups = [
         color: '#3A8E91',
         textColor: '#FFFFFF',
         description:
-            '"Readmission measures examine returns to the hospital following a hospitalization."',
+            'This category looks at how often patients unexpectedly return to a hospital after receiving care. Frequent, unplanned returns may indicate a problem with treatment, recovery, or transition from hospital to home.',
         question:
             'How often do patients need to return for hospital care?', 
         source: 'Medicare Care Compare',
@@ -46,7 +46,7 @@ const measureGroups = [
         color: '#BA6567',
         textColor: '#FFFFFF',
         description:
-            '"Safety of Care measures examine potentially preventable injury and complications due to care provided during a hospitalization."', 
+            'This category examines how well hospitals prevent harm during a patient\' stay, including infections or complications.', 
         question:
             'How well does the hospital protect patients from harm?', 
         source: 'Medicare Care Compare',
@@ -59,7 +59,7 @@ const measureGroups = [
         color: '#779DBF',
         textColor: '#222222',
         description:
-            '"Timely and Effective Care measures examine how often or how quickly hospitals provide care that research shows get the best results for patients.."',
+            'This category looks at whether patients receive appropriate treatments and services when they need them. Some examples are emergency wait times and following recommended practices.', 
         question:
             'Are patients receiving the right care at the right time?', 
         source: 'Medicare Care Compare',
@@ -128,10 +128,11 @@ export default function RatingBreakdown() {
             <h1 className='section-header'>Five Categories, One Star Rating</h1>
 
             <p className='content'>
-                A hospital's overall star rating combines five
-                categories of healthcare quality. Each category
-                contributes a different weight to the calculation.
-                Scroll to explore what each category measures.
+                A hospital's overall star rating combines five different areas 
+                of healthcare quality. Each area contributes a percentage to the 
+                overall quality score. Some areas carry more weight than others. 
+
+                Scroll to explore what each category measures and why it might matter to you.
             </p>
 
             <div className='breakdown-layout'>
@@ -264,7 +265,7 @@ export default function RatingBreakdown() {
             <p className='source-caption'>
                 Source: CMS Overall Hospital Quality Star Rating
                 methodology. Standard weights are shown for hospitals
-                with all five measure groups available.
+                with all five measure groups available. 
                 {' '}
                 <a
                     href='https://public.tableau.com/views/FiveCategoriesOneStarRating/Dashboard1'
@@ -276,9 +277,22 @@ export default function RatingBreakdown() {
             </p>
 
             <p className='content'>
-                If a hospital has no measure in one of these categories, 
-                the percentages are redistributed proportionally to the other 
-                measure groups. The overall rating is a summary of different 
+                These percentages 
+                show how much each category controbutes to the standard overall 
+                quality score, not the percentage of patients experiencing 
+                an outcome. 
+            </p>
+
+            <p className='content'>
+                Not every hospital has enough information available for all five 
+                categories. When information for an entire category is insufficient 
+                or unavailable, its weight is redistributed across the remaining categories. 
+            </p>
+
+            <p className='content'>
+                This means that two hospitals can receive the same overall star 
+                rating even when their ratings are based on different sets of information. 
+                The overall rating is a summary of different 
                 aspects of quality, which can hide low, individual measures. 
             </p>
 
